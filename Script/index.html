@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Scripts de Atendimento</title>
+  <!-- favicon -->
+  <link rel="icon" type="image" href="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f4ac.png">
   <!-- JS externo -->
   <script src="js/script.js"></script>
   <!-- Fonte -->
@@ -29,7 +31,7 @@
 <br>
 <div class="grid">
 
-  <div class="card" data-category="abertura-manha">
+  <div class="card" id="card-manha" data-category="abertura-manha">
     <span class="tag-aberturassa-abertura">Abertura</span>
 
     <!-- Bom dia -->
@@ -48,7 +50,7 @@
 
   <!-- Boa tarde -->
 
-    <div class="card" data-category="abertura-tarde">
+    <div class="card" id="card-tarde" data-category="abertura-tarde">
     <span class="tag-aberturassa-abertura">Abertura</span>
 
     <div class="card-body">
@@ -109,8 +111,41 @@
   </div>
   <!-- Instalação -->
 
-</div>
+  <!-- Mudar endereço IP -->
+      <div class="card" data-category="preguica">
+    <span class="tag-aberturassa-tec">Técnico</span>
 
+    <div class="card-body">
+      <div class="script-label">Instalação</div>
+      <div class="script-text">
+        Mudar endereço IP
+      </div>
+    </div>
+
+    <button class="copy-btn" onclick="copyScript(this)">
+      Copiar
+    </button>
+  </div>
+  <!-- Mudar o endereço IP  -->
+
+  <!-- explicação  -->
+        <div class="card" data-category="explicacao">
+    <span class="tag-aberturassa-tec">Técnico</span>
+
+    <div class="card-body">
+      <div class="script-label">Explicação IP</div>
+      <div class="script-text">
+        Explicação do IP oscilante 
+      </div>
+    </div>
+
+    <button class="copy-btn" onclick="copyScript(this)">
+      Copiar
+    </button>
+  </div>
+
+</div>
+    <!-- explicação  -->
 <br>
 <br>
 

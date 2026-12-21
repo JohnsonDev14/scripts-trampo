@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Scripts de Atendimento</title>
+  <!-- favicon -->
+  <link rel="icon" type="image" href="https://images.emojiterra.com/google/noto-emoji/unicode-15/color/512px/1f4ac.png">
   <!-- JS externo -->
   <script src="js/script.js"></script>
   <!-- Fonte -->
@@ -29,15 +31,14 @@
 <br>
 <div class="grid">
 
-  <div class="card" data-script="Com esse problema, infelizmente eu não consigo ajudar. Nesse caso é com o nosso suporte Geral, vou transferir o chat e eles vão solucionar o problema o quanto antes!">
-    <span class="tag-transf">Geral</span>
+  <div class="card" data-category="suporte-geral">
+    <span class="tag-geral">Geral</span>
 
     <!-- Geral -->
     <div class="card-body">
       <div class="script-label">Suporte Geral</div>
       <div class="script-text">
-       Com esse problema, infelizmente eu não consigo ajudar. <br>
-    Nesse caso é com o nosso suporte Geral, vou transferir o chat e eles vão solucionar o problema o quanto antes!
+        Transferir para o suporte geral
       </div>
     </div>
 
@@ -48,14 +49,13 @@
   <!-- Geral -->
 
       <!-- Comercial -->
-        <div class="card" data-script="Com esse problema, Nesse caso é com o nosso suporte comercial, entre em contato com eles pelo numero de Whatsapp 11 94018-4066">
-    <span class="tag-transf">Comercial</span>
+        <div class="card" data-category="comercial">
+    <span class="tag-comercial">Comercial</span>
 
     <div class="card-body">
-      <div class="script-label">Suporte Geral</div>
+      <div class="script-label">Comercial</div>
       <div class="script-text">
-       Com esse problema, infelizmente eu não consigo ajudar. <br>
-    Nesse caso é com o nosso suporte comercial, entre em contato com eles pelo numero de Whatsapp 11 94018-4066
+        Enviar numero do comercial
       </div>
     </div>
     
@@ -66,15 +66,13 @@
   </div>
   <!-- Comercial -->
   <!-- Financeiro Inicio -->
-        <div class="card" data-script=" Pelo que verifiquei há pendencias financeiras.
-Nesse caso é com o nosso Setor Financeiro, entre em contato com eles pelo numero de Whatsapp 11 94795-2851">
+        <div class="card" data-category="financeiro">
     <span class="tag-transf-finan">Financeiro</span>
 
     <div class="card-body">
       <div class="script-label">Financeiro</div>
       <div class="script-text">
-      Pelo que verifiquei há pendencias financeiras. <br>
-Nesse caso é com o nosso Setor Financeiro, entre em contato com eles pelo numero de Whatsapp 11 94795-2851
+        Enviar numero do financeiro
       </div>
     </div>
     
@@ -84,27 +82,6 @@ Nesse caso é com o nosso Setor Financeiro, entre em contato com eles pelo numer
     </button>
   </div>
   <!-- Financeiro Fim -->
-
-   <br>
-<div class="divider-correction">— Erro geral</div>
-<div class="grid">
-
-  <div class="card" data-script="Ao que tudo indica, isso é um problema geral com o sistema, ele já foi identificado e a equipe de desenvolvimento já esta trabalhando numa solução, logo em breve o problema será resolvido">
-    <span class="xijao">Deu Ruim Geral</span>
-
-    <!-- Bom dia -->
-    <div class="card-body">
-      <div class="script-label">Erro no sistema</div>
-      <div class="script-text">
-        Ao que tudo indica, isso é um problema geral com o sistema, ele já foi identificado e a equipe de desenvolvimento já esta trabalhando numa solução, logo em breve o problema será resolvido
-      </div>
-    </div>
-
-    <button class="copy-btn" onclick="copyScript(this)">
-      Copiar
-    </button>
-  </div>
-  <!-- Bom dia -->
 
 </div>
 
